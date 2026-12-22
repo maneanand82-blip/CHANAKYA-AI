@@ -10,4 +10,4 @@ Knowledge for Everyone.
 - Free Learning
 - Science
 - History
-- Chanakya Niti
+- Chanakya Niti 
